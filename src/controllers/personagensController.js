@@ -17,7 +17,7 @@ const getAllPersonagens = (req, res) => {
 
     if (tipo) {
         resultado = resultado.filter(personagens => 
-            personagens.profissao.toLowerCase().includes(tipo.toLowerCase())
+            personagens.tipo.toLowerCase().includes(tipo.toLowerCase())
         );
     }
 
